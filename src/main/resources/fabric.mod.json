@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "optimized",
+  "version": "${version}",
+  "name": "Optimized",
+  "description": "After a bow shot, places a rail and a TNT minecart. Use only where macros are allowed.",
+  "icon": "assets/optimized/icon.png",
+  "environment": "client",
+  "entrypoints": {"client": ["optimized.OptimizedClient"]},
+  "mixins": ["optimized.mixins.json"],
+  "depends": {"fabricloader": ">=0.18.4", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*"}
+}
