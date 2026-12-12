@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "optimized.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameModeMixin"],
+  "injectors": {"defaultRequire": 1}
+}
